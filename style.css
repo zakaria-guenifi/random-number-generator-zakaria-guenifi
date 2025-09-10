@@ -122,10 +122,12 @@ h1 {
   &:hover {
     background-color: var(--bg-hover);
   }
+  
   &:focus-visible {
     outline: 0px dotted black;
     background-color: var(--bg-hover);
   }
+
   &:active {
     background-color: var(--bg-active);
   }
