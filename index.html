@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Number Generator 🎲</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!--inputs and generate button-->
+    <article class="generator-card">
+      <h1>Random Number Generator</h1>
+      <p>Enter minimum and maximum numbers.</p>
+      <div class="range-inputs">
+        <div class="min-col">
+          <label for="min">Min</label>
+          <br>
+          <input type="number" name="min" value="0" id="min">
+        </div>
+        <div class="max-col">
+          <label for="max">Max</label>
+          <br>
+          <input type="number" name="max" value="100" id="max">
+        </div>
+      </div>
+      <button type="button" id="generate-num-btn">Generate</button>
+    </article>
+    <!--number and save and copy buttons-->
+    <div class="result-display">
+      <p id="display-p">0</p>
+      <div class="display-btns">
+        <button type="button" id="save-btn">save</button>
+        <button type="button" id="copy-btn">copy</button>
+      </div>
+    </div>
+    <button type="button" id="clear-all-btn">clear all </button>
+    <div class="history" id="history">
+    </div>
+  </main>
+  <p class="footnote" id="footnote"></p>
+  <script src="/counter project/main.js"></script>
+</body>
+</html>

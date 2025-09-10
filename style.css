@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, p {
+  margin-block-start: 0;
+}
+
+:root {
+  --bg-hover: #e4e3e3;
+  --bg-active: #b1b1b1;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+}
+
+body {
+  display: grid;
+  justify-content: center;
+  margin-inline: 1rem;
+  margin-block: 0rem;
+  block-size: 100dvh;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.generator-card {
+  display: grid;
+  justify-content: center;
+  gap: 0;
+  margin-block-start: 2rem;
+
+  p {
+    margin-block-end: 0.5rem;
+  }
+  .range-inputs {
+   display: flex;
+   justify-content: space-between;
+   gap: .5rem;
+
+   & > div {
+    margin-block-end: .5rem;
+    inline-size: 100%;
+   }
+  }
+}
+
+h1 {
+  margin-block-end: 0.75rem;
+}
+
+#min, #max {
+  padding-inline-start: .5rem;
+  inline-size: 100%;
+  block-size: 1.5rem;
+  border: 2px solid black;
+
+  appearance: none;
+  -moz-appearance: textfield;
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+  }
+
+  &:hover, &:focus-visible {
+    outline: 2px dotted rgb(0, 0, 0);
+    outline-offset: -2px;
+    border: 2px solid transparent;
+  }
+}
+
+#generate-num-btn {
+  margin-block-end: 1rem;
+  block-size: 2rem;
+  font-size: 1.125rem;
+  color: white;
+  background-color: black;
+  border: transparent;
+  cursor: pointer;
+
+  &:hover, &:focus-visible {
+    outline: 2px dotted rgb(255, 255, 255);
+    outline-offset: -2px;
+  }
+
+  &:active {
+    background-color: #363636;
+  }
+}
+
+.result-display {
+  position: relative;
+  justify-content: center;
+  margin-block-end: 1rem;
+  border: 2px dotted rgb(0, 0, 0);
+  overflow: hidden;
+  
+  p {
+    margin: 0;
+    font-size: 6rem;
+    text-align: center;
+  }
+}
+
+.display-btns {
+  display: flex;
+  justify-content: space-around;
+  border-block-start: 2px dotted black;
+
+}
+
+#copy-btn,
+#save-btn {
+  padding-block: 0.4rem;
+  inline-size: 100%;
+  font-size: 1rem;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--bg-hover);
+  }
+  &:focus-visible {
+    outline: 0px dotted black;
+    background-color: var(--bg-hover);
+  }
+  &:active {
+    background-color: var(--bg-active);
+  }
+}
+
+#copy-btn {
+  border-inline-start: 2px dotted black;
+  
+}
+
+.history {
+  display: flex;
+  flex-direction: column-reverse;
+  div {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-block-end: 0.5rem;
+    border-bottom: 2px dotted black;
+    button {
+      position: absolute;
+      top: -3px;
+      right: 0;
+      padding-block-end: 0.2rem;
+      font-weight: bold;
+      background-color: transparent;
+      border: none;
+
+      &:hover {
+        background-color: #e4e3e3;
+      }
+      &:active {
+        background-color: #b1b1b1;
+      }
+    }
+  }
+  
+}
+
+#clear-all-btn {
+  visibility: hidden;
+  inline-size: 100%;
+  margin-block-end: 0.8rem;
+  padding-block: 0.4rem;
+  font-size: 1rem;
+  background-color: transparent;
+  border: 2px dotted black;
+
+  &:hover {
+    background-color: #e4e3e3;
+  }
+  &:active {
+    background-color: #b1b1b1;
+  }
+}
+
+
+.footnote {
+  margin-block: 0rem;
+  padding-block: 1rem;
+  justify-self: center;
+  align-self: flex-end;
+  text-align: center;
+}
